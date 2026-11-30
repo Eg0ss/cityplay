@@ -229,7 +229,7 @@ Get-Content storage/logs/laravel.log -Tail 60
 
 ```bash
 # Git Bash / macOS / Linux
-tail -n 60 storage/logs/laravel.log
+tail -n 60 storage/logs/laravel.log ou grep -oE "[0-9]{6}" storage/logs/laravel.log | tail -n 1
 ```
 
 Repérer le code sous la ligne *« Voici votre code de double authentification… »* et le saisir dans la fenêtre de vérification. Si le code a expiré, il suffit de se reconnecter pour en recevoir un nouveau. Une fois le code validé, il n'est plus redemandé pour ce compte.
